@@ -1,0 +1,41 @@
+================================================================
+14 papers, 350 questions
+================================================================
+always A            90/350 = 0.257
+longest option      41/350 = 0.117
+shortest option    150/350 = 0.429
+this rule          155/350 = 0.443
+
+per exam session
+exam       sets  questions  hits     acc  score
+2023.06       2         50    19   38.0%     94
+2023.12       2         50    28   56.0%    139
+2024.06       2         50    18   36.0%     89
+2024.12       2         50    23   46.0%    114
+2025.06       2         50    27   54.0%    134
+2025.12       2         50    21   42.0%    104
+2026.06       2         50    19   38.0%     94
+
+per paper
+  2023年6月英语六级（第1套 · 含听力）   rule  9  short 10  long  2  A  6
+  2023年6月英语六级（第2套 · 含听力）   rule 10  short  9  long  4  A  7
+  2023年12月英语六级（第1套 · 含听力   rule 15  short 16  long  1  A  7
+  2023年12月英语六级（第2套 · 含听力   rule 13  short 13  long  2  A  7
+  2024年6月英语六级（第1套 · 含听力）   rule  8  short  7  long  2  A  7
+  2024年6月英语六级（第2套 · 含听力）   rule 10  short  8  long  8  A  6
+  2024年12月英语六级（第1套 · 含听力   rule 12  short 12  long  3  A  6
+  2024年12月英语六级（第2套 · 含听力   rule 11  short 10  long  3  A  7
+  2025年6月英语六级（第1套 · 含听力）   rule 11  short 10  long  2  A  6
+  2025年6月英语六级（第2套 · 含听力）   rule 16  short 15  long  1  A  6
+  2025年12月英语六级（第1套 · 含听力   rule 11  short 12  long  3  A  6
+  2025年12月英语六级（第2套 · 含听力   rule 10  short 10  long  1  A  6
+  2026年6月英语六级（第1套 · 含听力）   rule  6  short  5  long  5  A  7
+  2026年6月英语六级（第2套 · 含听力）   rule 13  short 13  long  4  A  6
+
+answer position by character length
+  shortest   165  47.1%
+  2nd         84  24.0%
+  3rd         69  19.7%
+  longest     32  9.1%
+
+expected listening score: 110 / 248.5
